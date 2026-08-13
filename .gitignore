@@ -1,0 +1,9 @@
+MuseScore/
+MuseScoreNightly/
+server/.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+musescore_mcp_plan.md
+HANDOFF.md
